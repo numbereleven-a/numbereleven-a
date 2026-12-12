@@ -12,8 +12,6 @@
 <tr><td align="center"><img src="assets/stat-0.png" alt="31 public project repositories" width="276"></td><td align="center"><img src="assets/stat-1.png" alt="5 categories" width="276"></td><td align="center"><img src="assets/stat-2.png" alt="2 support methods" width="276"></td></tr>
 </table>
 
-<sub>31 public project repositories before creating this profile; the profile repository is excluded. Snapshot: 2026-12-12.</sub>
-
 ## Project ecosystem
 
 <table>
