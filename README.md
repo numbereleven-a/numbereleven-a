@@ -6,7 +6,7 @@
 
 <p align="center">I develop, adapt and maintain practical software, gaming tools, plugins and utilities for Windows, Smart TVs, networking devices and browsers.</p>
 
-<p align="center"><a href="https://boosty.to/numbereleven"><img src="assets/boosty.png" alt="Support on Boosty" width="175"></a> <a href="#support-development"><img src="assets/ton.png" alt="USDT on TON" width="175"></a></p>
+<p align="center"><a href="https://boosty.to/numbereleven"><img src="assets/boosty.png" alt="Support on Boosty" width="175"></a> <a href="https://github.com/numbereleven-a/numbereleven-a/blob/main/README.md#user-content-support-development"><img src="assets/ton.png" alt="USDT on TON" width="175"></a></p>
 
 <table>
 <tr><td align="center"><img src="assets/stat-0.png" alt="31 public project repositories" width="276"></td><td align="center"><img src="assets/stat-1.png" alt="5 categories" width="276"></td><td align="center"><img src="assets/stat-2.png" alt="2 support methods" width="276"></td></tr>
@@ -17,9 +17,9 @@
 ## Project ecosystem
 
 <table>
-<tr><td align="center"><a href="#smart-tv--tizen"><img src="assets/smart-tv.png" alt="Smart TV / Tizen" width="420"></a></td><td align="center"><a href="#gaming-tools"><img src="assets/gaming.png" alt="Gaming Tools" width="420"></a></td></tr>
-<tr><td align="center"><a href="#networking"><img src="assets/networking.png" alt="Networking" width="420"></a></td><td align="center"><a href="#windows-utilities"><img src="assets/windows.png" alt="Windows Utilities" width="420"></a></td></tr>
-<tr><td align="center"><a href="#browser-extensions"><img src="assets/browser.png" alt="Browser Extensions" width="420"></a></td><td align="center"><a href="#support-development"><img src="assets/support.png" alt="Support Development" width="420"></a></td></tr>
+<tr><td align="center"><a href="https://github.com/numbereleven-a/numbereleven-a/blob/main/README.md#user-content-smart-tv--tizen"><img src="assets/smart-tv.png" alt="Smart TV / Tizen" width="420"></a></td><td align="center"><a href="https://github.com/numbereleven-a/numbereleven-a/blob/main/README.md#user-content-gaming-tools"><img src="assets/gaming.png" alt="Gaming Tools" width="420"></a></td></tr>
+<tr><td align="center"><a href="https://github.com/numbereleven-a/numbereleven-a/blob/main/README.md#user-content-networking"><img src="assets/networking.png" alt="Networking" width="420"></a></td><td align="center"><a href="https://github.com/numbereleven-a/numbereleven-a/blob/main/README.md#user-content-windows-utilities"><img src="assets/windows.png" alt="Windows Utilities" width="420"></a></td></tr>
+<tr><td align="center"><a href="https://github.com/numbereleven-a/numbereleven-a/blob/main/README.md#user-content-browser-extensions"><img src="assets/browser.png" alt="Browser Extensions" width="420"></a></td><td align="center"><a href="https://github.com/numbereleven-a/numbereleven-a/blob/main/README.md#user-content-support-development"><img src="assets/support.png" alt="Support Development" width="420"></a></td></tr>
 </table>
 
 ## Featured projects

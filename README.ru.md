@@ -6,7 +6,7 @@
 
 <p align="center">Разрабатываю, адаптирую и поддерживаю приложения, игровые инструменты, плагины и утилиты для Windows, Smart TV, сетевых устройств и браузеров.</p>
 
-<p align="center"><a href="https://boosty.to/numbereleven"><img src="assets/boosty.png" alt="Support on Boosty" width="175"></a> <a href="#support-development"><img src="assets/ton.png" alt="USDT on TON" width="175"></a></p>
+<p align="center"><a href="https://boosty.to/numbereleven"><img src="assets/boosty.png" alt="Support on Boosty" width="175"></a> <a href="https://github.com/numbereleven-a/numbereleven-a/blob/main/README.ru.md#user-content-support-development"><img src="assets/ton.png" alt="USDT on TON" width="175"></a></p>
 
 <table>
 <tr><td align="center"><img src="assets/stat-0-ru.png" alt="31 public project repositories" width="276"></td><td align="center"><img src="assets/stat-1-ru.png" alt="5 categories" width="276"></td><td align="center"><img src="assets/stat-2-ru.png" alt="2 support methods" width="276"></td></tr>
@@ -17,9 +17,9 @@
 ## Project ecosystem
 
 <table>
-<tr><td align="center"><a href="#smart-tv--tizen"><img src="assets/smart-tv-ru.png" alt="Smart TV / Tizen" width="420"></a></td><td align="center"><a href="#gaming-tools"><img src="assets/gaming-ru.png" alt="Игровые инструменты" width="420"></a></td></tr>
-<tr><td align="center"><a href="#networking"><img src="assets/networking-ru.png" alt="Сетевые инструменты" width="420"></a></td><td align="center"><a href="#windows-utilities"><img src="assets/windows-ru.png" alt="Утилиты Windows" width="420"></a></td></tr>
-<tr><td align="center"><a href="#browser-extensions"><img src="assets/browser-ru.png" alt="Расширения браузеров" width="420"></a></td><td align="center"><a href="#support-development"><img src="assets/support-ru.png" alt="Поддержка разработки" width="420"></a></td></tr>
+<tr><td align="center"><a href="https://github.com/numbereleven-a/numbereleven-a/blob/main/README.ru.md#user-content-smart-tv--tizen"><img src="assets/smart-tv-ru.png" alt="Smart TV / Tizen" width="420"></a></td><td align="center"><a href="https://github.com/numbereleven-a/numbereleven-a/blob/main/README.ru.md#user-content-gaming-tools"><img src="assets/gaming-ru.png" alt="Игровые инструменты" width="420"></a></td></tr>
+<tr><td align="center"><a href="https://github.com/numbereleven-a/numbereleven-a/blob/main/README.ru.md#user-content-networking"><img src="assets/networking-ru.png" alt="Сетевые инструменты" width="420"></a></td><td align="center"><a href="https://github.com/numbereleven-a/numbereleven-a/blob/main/README.ru.md#user-content-windows-utilities"><img src="assets/windows-ru.png" alt="Утилиты Windows" width="420"></a></td></tr>
+<tr><td align="center"><a href="https://github.com/numbereleven-a/numbereleven-a/blob/main/README.ru.md#user-content-browser-extensions"><img src="assets/browser-ru.png" alt="Расширения браузеров" width="420"></a></td><td align="center"><a href="https://github.com/numbereleven-a/numbereleven-a/blob/main/README.ru.md#user-content-support-development"><img src="assets/support-ru.png" alt="Поддержка разработки" width="420"></a></td></tr>
 </table>
 
 ## Featured projects
